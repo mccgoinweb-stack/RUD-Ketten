@@ -1,0 +1,1 @@
+﻿Nota per l'agente (knowledge file): la easy2go ha lo smontaggio più articolato finora (8 passi) e include un passo STOP come la EASYTOP V. Il montaggio in 7 passi prevede rotazione parziale della ruota al passo 4. Nessun aggancio CLACK — tensionamento manuale tradizionale.

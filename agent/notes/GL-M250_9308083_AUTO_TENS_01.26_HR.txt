@@ -1,0 +1,1 @@
+﻿Nota per l'agente (knowledge file): la EASYTOP V usa tensionamento automatico con aggancio CLACK! multiplo durante il montaggio (ai passi 1, 3 e 5). Il passo 3 prevede la rotazione della ruota di 1/4 di giro dopo il primo aggancio — come per la ÖKOmat. Lo smontaggio include un passo STOP che blocca il sistema prima di rimuovere la catena.
